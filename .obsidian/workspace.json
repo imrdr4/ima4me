@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "7cbcc9d8d2567c62",
+    "type": "split",
+    "children": [
+      {
+        "id": "70d73a179b05d3b2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a835fa19e454331f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06-Daily/2026-6-4.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-6-4"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6ee3b161c26f387c",
+    "type": "split",
+    "children": [
+      {
+        "id": "20542e649b5decec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "23a8be75b28ffcc8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "b8147ff501af6da7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#LLM  ",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "5d85a687f54b0875",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1006b49493dcd388",
+    "type": "split",
+    "children": [
+      {
+        "id": "9a5739c580026888",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "df9fd768e3ef5b9d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00-Inbox/AI文件夹原始链接汇总.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "AI文件夹原始链接汇总 的反向链接列表"
+            }
+          },
+          {
+            "id": "78bb8412f53cc30d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "00-Inbox/AI文件夹原始链接汇总.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "AI文件夹原始链接汇总 的出链列表"
+            }
+          },
+          {
+            "id": "0c974c72d6b4086f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "f8fb4b4d6e86c2d0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "9fb2325132a11c8b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00-Inbox/AI文件夹原始链接汇总.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "AI文件夹原始链接汇总 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "a835fa19e454331f",
+  "lastOpenFiles": [
+    "00-Inbox/跨境电商从0到1实战指南.md",
+    "00-Inbox/大数跨境｜跨境从业者专属的媒体平台.md",
+    "00-Inbox/2026年赚钱机会分析.md",
+    "Clippings/让 Claude Code 成本爆降 89%，这个开源工具有点猛 1.md",
+    "Clippings/全球首家！文本+生图+生视频，全模态 API 同时免费，无限期.md",
+    "Clippings/欢乐马Happy Horse 1.0模型vs Seedance2.0对比测评.md",
+    "Clippings/本地部署大模型，除了Ollama、LM Studio，还有这款工具，比他俩更全面.md",
+    "Clippings/2026年做一人公司，从底层逻辑到系统实操，这篇完整了.md",
+    "06-Daily/2026-6-4.md",
+    "Clippings/全球首家！文本+生图+生视频，全模态 API 同时免费，无限期 1.md",
+    "00-Inbox/石家庄居民阶梯电价标准.md",
+    "Clippings/让 Claude Code 成本爆降 89%，这个开源工具有点猛.md",
+    "00-Inbox/ima知识库AI目录原始链接.md",
+    "00-Inbox/AI文件夹原始链接汇总.md",
+    "00-Inbox/想用好Deepseek？整理了100个常用的Deepseek指令（创作、学习、工作、生活）.md",
+    "Clippings",
+    "05-Templates/tp-daily.md",
+    "05-Templates/tp-book.md",
+    "01-Projects/_椤圭洰妯℃澘.md",
+    "05-Templates/tp-project.md",
+    "05-Templates/tp-zettel.md",
+    "07-Attachments",
+    "06-Daily",
+    "05-Templates",
+    "04-Archives",
+    "03-Resources/英语学习",
+    "03-Resources/经济常识",
+    "03-Resources/电子产品",
+    "03-Resources/婚恋情感",
+    "03-Resources/地缘与战略"
+  ]
+}
