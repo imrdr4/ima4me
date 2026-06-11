@@ -1,6 +1,6 @@
 ---
-status: "进行�?
-priority: "�?
+status: "进行中"
+priority: "中"
 deadline: ""
 tags: [project]
 ---
